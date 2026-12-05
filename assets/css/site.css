@@ -88,8 +88,10 @@ code, kbd { font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace
 .btn:active { transform: translateY(1px); box-shadow: 0 -1px 0 rgba(0, 0, 0, 0.16) inset, 0 3px 8px rgba(47, 122, 75, 0.25); }
 .btn-soft { background: var(--mint-200); color: var(--leaf-deep); box-shadow: 0 -3px 0 rgba(47, 122, 75, 0.14) inset, 0 6px 14px rgba(47, 122, 75, 0.12); }
 .btn-ghost { background: #fff; color: var(--leaf-deep); box-shadow: 0 0 0 2px var(--mint-300) inset, 0 6px 14px rgba(47, 122, 75, 0.08); }
-.btn-butter { background: var(--butter-200); color: var(--on-butter); box-shadow: 0 -3px 0 rgba(120, 90, 0, 0.18) inset, 0 8px 18px rgba(184, 138, 0, 0.25); }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
+/* Official Google Play badge. The PNG is Google's artwork and already carries the required clear space (1/4 of the badge height) on every side, so the image box is the clear zone: do not add margin or crop. */
+.play-badge { display: inline-block; line-height: 0; }
+.play-badge img { display: block; height: 72px; width: auto; }
 .btn svg { width: 20px; height: 20px; flex: none; }
 
 /* ---------- hero ---------- */
